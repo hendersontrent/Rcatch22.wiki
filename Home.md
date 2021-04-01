@@ -1,3 +1,3 @@
-# catchEmAll <img src="man/figures/logo.png" align="right" width="120" />
+# catchEmAll <img src="https://github.com/hendersontrent/catch22/blob/main/man/figures/logo.png" align="right" width="120" />
 
 Welcome to the wiki for `catch22` - an R package to calculate and visualise [22 CAnonical Time-series CHaracteristics](https://github.com/chlubba/catch22) (catch). The package is efficient and scalable with all computations coded in C and C++, and also follows the [tidy data](https://www.tidyverse.org) philosophy for all data handling, outputs and statistical graphics.
