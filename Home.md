@@ -6,7 +6,11 @@ Please click through the pages for information on package functionality, purpose
 
 ## Installation
 
-*Coming to CRAN soon... Stay posted!*
+You can install the stable version of Rcatch22 from CRAN using the following:
+
+```
+install.packages("Rcatch22")
+```
 
 You can install the development version of `catch22` from GitHub using the following:
 
